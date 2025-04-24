@@ -53,4 +53,4 @@ You can **duplicate and modify** these, or create new ones to match your project
 For additional guidance on style sheets, see:  
 **[Common UI Widget Library and Widget Styling – Epic Documentation](https://dev.epicgames.com/documentation/en-us/unreal-engine/common-ui-plugin-for-advanced-user-interfaces-in-unreal-engine)**
 
-
+[**Next Setup the Button**](https://github.com/badadum/CommonInputRebinding/wiki/Setting-Up-the-Button)
