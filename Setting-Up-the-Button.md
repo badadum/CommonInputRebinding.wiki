@@ -55,4 +55,4 @@ For additional guidance on style sheets, see:
 
 
 
-[**Next Setup the Button**](https://github.com/badadum/CommonInputRebinding/wiki/Setting-Up-the-Button)
+
