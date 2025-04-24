@@ -14,6 +14,7 @@
 - **Set up Default Navigation Actions**  
   Support global click and back button functionality.
 
+For full setup instructions, see the [Setting up Common UI](https://github.com/badadum/CommonInputRebinding/wiki/Setting-up-Common-UI) page in the wiki.
 ---
 
 ### Setup Enhanced Input
