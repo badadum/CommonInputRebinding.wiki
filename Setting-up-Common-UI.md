@@ -100,4 +100,4 @@ The `Project Settings > Plugins > Common UI Framework` menu includes several add
 
 ![Screenshot 2025-04-24 084732](https://github.com/user-attachments/assets/a3dc2ae4-42f1-4427-9bf8-3448af3d5cfb)
 
-
+[**Next Setup Enhanced Input**](https://github.com/badadum/CommonInputRebinding/wiki/Setting-up-Enhanced-Input)
