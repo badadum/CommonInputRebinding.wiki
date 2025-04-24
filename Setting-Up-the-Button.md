@@ -27,6 +27,7 @@ To use the **Input Remapping Button**, you must:
 1. Select the button in the **Viewport** or in the **Widget Hierarchy**
 2. In the button’s **Details Panel**:
    - Set the **Brush Helper Controller Data** to the [`ControllerDataBrushHelper`](https://github.com/badadum/CommonInputRebinding/wiki/Setting-up-Common-UI#steps-to-create-a-controllerdatabrushhelper-asset) asset for the appropriate input device 
+   - Set the Binding Name to the [appropriate Input](https://github.com/badadum/CommonInputRebinding/wiki/Setting-up-Enhanced-Input#setup-remapping-in-the-input-mapping-context)
    - Set the [Input Mapping Context](https://dev.epicgames.com/documentation/en-us/unreal-engine/enhanced-input-in-unreal-engine#inputmappingcontexts)
    - *(Optional)* Select a **Preview Key**
    - If this is a **gamepad input**, check the `Is Gamepad Key` checkbox
