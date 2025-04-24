@@ -8,11 +8,6 @@ Under **Plugins/CommonInputRebinding/Widgets** you will find sample widget panel
 
 ![Screenshot 2025-04-24 102852](https://github.com/user-attachments/assets/68e0b9c8-02b8-4811-b76b-33afc9282697)
 
+If you load the map in the plugin's content folder and start Play in Editor, the sample UI will be added to the screen. Clicking on any of the buttons will trigger a remapping of the input, which is automatically saved. Ending PIE and starting it again will allow you to see the remapping has persisted. 
 
-To use the **Input Remapping Button**, you must:
-
-1. **Add the button to a widget**
-2. **Set the Brush Helper Controller Data**
-3. **Set the Binding Name**
-4. **Set the Input Mapping Context**
-5. **Set the Gamepad Accept Key**
+Setting up these buttons with your own Enhanced Input setup will allow your players to remap their controls. 
