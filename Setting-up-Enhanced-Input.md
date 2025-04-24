@@ -38,3 +38,6 @@ Under each action in the Input Mapping Context asset, set the **Player Mappable 
 ![Screenshot 2025-04-24 101202](https://github.com/user-attachments/assets/b8a98dd2-324f-49f0-bbfe-7a08b5bdbbdc)
 
 More detailed information on setting up Enhanced Input can be found in the [**Epic Documentation**](https://dev.epicgames.com/documentation/en-us/unreal-engine/enhanced-input-in-unreal-engine#inputmappingcontexts)
+
+
+[**Next Setup the Button**](https://github.com/badadum/CommonInputRebinding/wiki/Setting-Up-the-Button)
