@@ -1,4 +1,4 @@
-# ## ### ### ## Quick Start
+## Quick Start
 
 ### Setup Common UI
 
@@ -14,7 +14,7 @@
 - **Set up Default Navigation Actions**  
   Support global click and back button functionality.
 
-For full setup instructions, see the [Setting up Common UI](https://github.com/badadum/CommonInputRebinding/wiki/Setting-up-Common-UI) page in the wiki.
+For full setup instructions, see the [Setting up Common UI](https://github.com/badadum/CommonInputRebinding/wiki/Setting-up-Common-UI)
 
 ---
 
@@ -27,6 +27,9 @@ For full setup instructions, see the [Setting up Common UI](https://github.com/b
 5. **Set a default Player Mappable Key Profile Class**
 6. **Create and use Enhanced Input Mapping Contexts and Input Actions**
 
+For full setup instructions, see the [Setting up Enhanced Input](https://github.com/badadum/CommonInputRebinding/wiki/Setting-up-Enhanced-Input)
+
+
 ---
 
 ### Add the Button to a Widget
@@ -37,3 +40,6 @@ For full setup instructions, see the [Setting up Common UI](https://github.com/b
    - Set the **Binding Name**
    - Set the **Input Mapping Context**
    - Set the **Gamepad Accept Key**
+
+For full setup instructions, see the [Setting Up the Button](https://github.com/badadum/CommonInputRebinding/wiki/Setting-Up-the-Button)
+
