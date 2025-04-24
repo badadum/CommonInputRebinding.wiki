@@ -34,7 +34,7 @@ To use the **Input Remapping Button**, you must:
    - Set the **Gamepad Accept Key** to the key defined in your [**Input Action Data Tables**](https://dev.epicgames.com/documentation/en-us/unreal-engine/common-ui-quickstart-guide-for-unreal-engine#2creatinganinputactiondatatable)
 
 For more information, refer to the official documentation:  
-**[Common UI Quickstart – Epic Developer Documentation](https://dev.epicgames.com/documentation/en-us/unreal-engine/common-ui-plugin-quickstart)**
+**[Common UI Quickstart – Epic Developer Documentation](https://dev.epicgames.com/documentation/en-us/unreal-engine/common-ui-quickstart-guide-for-unreal-engine)**
 
 ![Screenshot 2025-04-24 085038](https://github.com/user-attachments/assets/a8a85a91-e804-40dd-b2e2-a8a5e7981591)
 
