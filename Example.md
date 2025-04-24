@@ -1,10 +1,8 @@
-## Example
+## Z Example
 
 Ensure you have set the content browser to show plugin content.
 
 ![Screenshot 2025-04-24 100215](https://github.com/user-attachments/assets/eb1941bf-6d97-4b72-9fdd-a6e61ee0e200)
-
-Under **Plugins/CommonInputRebinding/Map** here is a sample map
 
 Under **Plugins/CommonInputRebinding/Widgets** you will find sample widget panels.
 
