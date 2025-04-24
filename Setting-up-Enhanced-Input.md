@@ -30,3 +30,8 @@ Enable the plugin and restart the editor.
 
 
 ![Screenshot 2025-04-24 084905](https://github.com/user-attachments/assets/c2e4821a-0197-4323-95e1-3fdcc8ea9aa8)
+
+### Setup Remapping in the Input Mapping Context
+
+Under each action in the Input Mapping Context asset, set the **Player Mappable Key Settings** with a Name and Display Name. The Name you set here must be unique and will be used by the button for the Binding Name.
+
