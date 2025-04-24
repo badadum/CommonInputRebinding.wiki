@@ -51,7 +51,7 @@ The sample button uses three style sheets.
 You can **duplicate and modify** these, or create new ones to match your project’s UI.
 
 For additional guidance on style sheets, see:  
-**[Common UI Widget Library and Widget Styling – Epic Documentation](https://dev.epicgames.com/documentation/en-us/unreal-engine/common-ui-plugin-for-advanced-user-interfaces-in-unreal-engine)**
+**[Common UI Widget Library and Widget Styling – Epic Documentation](https://dev.epicgames.com/documentation/en-us/unreal-engine/common-ui-quickstart-guide-for-unreal-engine#5commonuiwidgetlibraryandwidgetstyling)**
 
 
 
