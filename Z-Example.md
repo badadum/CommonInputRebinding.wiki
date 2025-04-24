@@ -1,4 +1,4 @@
-## Z Example
+## Example
 
 Ensure you have set the content browser to show plugin content.
 
