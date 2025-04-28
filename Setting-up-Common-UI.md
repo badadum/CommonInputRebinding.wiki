@@ -45,6 +45,7 @@ To expose controller images to the widget, this plugin uses a subclass called `C
 
 1. Right-click in the **Content Browser** and select **Blueprint Class**
 2. Under **All Classes** Search for `ControllerDataBrushHelper` and click **Select** to create the asset
+![image](https://github.com/user-attachments/assets/fbd1d52e-882a-4a45-9673-7c2e4cc3886e)
 3. Populate the asset with appropriate images and metadata for one of the controllers you plan to support
 ![Screenshot 2025-04-24 084328](https://github.com/user-attachments/assets/f6d37707-83f4-49d3-89e7-e5319712cfe8)
 ![Screenshot 2025-04-24 084353](https://github.com/user-attachments/assets/7b2a103e-c8dc-4210-8b18-6da07ed4f3c8)
